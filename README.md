@@ -9,12 +9,12 @@ Built with ❤️ by Saurabh Mukhekar
 In a terminal Claude Code session:
 
 ```
-/plugin install christmas-wonderland --marketplace <owner>/<repo>
+/plugin install christmas-wonderland --marketplace saurabh20/christmas-wonderland
 ```
 
-Answer `y` to add the marketplace, then pick the user scope. From a shell: `claude plugin install christmas-wonderland --marketplace <owner>/<repo>`.
+Answer `y` to add the marketplace, then pick the user scope. From a shell: `claude plugin install christmas-wonderland --marketplace saurabh20/christmas-wonderland`.
 
-In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `<owner>/<repo>`, then Add plugin.
+In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `saurabh20/christmas-wonderland`, then Add plugin.
 
 ## Use
 
