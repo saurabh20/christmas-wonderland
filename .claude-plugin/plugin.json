@@ -1,0 +1,7 @@
+{
+  "name": "christmas-wonderland",
+  "version": "0.1.0",
+  "description": "A cozy Christmas cabin in a winter meadow. Snowfall follows your token use, and the storm builds as your context window fills.",
+  "author": { "name": "Saurabh Mukhekar" },
+  "license": "MIT"
+}

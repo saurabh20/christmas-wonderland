@@ -1,0 +1,5 @@
+{
+  "name": "christmas-wonderland",
+  "owner": { "name": "Saurabh Mukhekar" },
+  "plugins": [{ "name": "christmas-wonderland", "source": "./" }]
+}
