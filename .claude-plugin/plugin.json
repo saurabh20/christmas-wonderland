@@ -1,7 +1,21 @@
 {
   "name": "christmas-wonderland",
   "version": "0.1.0",
-  "description": "A cozy Christmas cabin in a winter meadow. Snowfall follows your token use, and the storm builds as your context window fills.",
-  "author": { "name": "Saurabh Mukhekar" },
-  "license": "MIT"
+  "description": "A cozy animated Christmas cabin for Claude. Snowfall follows your token use, and a storm builds as your context window fills, up to a full Christmas superstorm.",
+  "author": {
+    "name": "Saurabh Mukhekar",
+    "url": "https://www.blogsaays.com"
+  },
+  "license": "MIT",
+  "homepage": "https://www.blogsaays.com",
+  "repository": "https://github.com/saurabh20/christmas-wonderland",
+  "keywords": [
+    "christmas",
+    "theme",
+    "snow",
+    "winter",
+    "animated",
+    "backdrop",
+    "context-window"
+  ]
 }
